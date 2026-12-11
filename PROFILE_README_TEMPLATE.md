@@ -1,38 +1,51 @@
-# Hi, I'm Prathmesh Babasaheb Bhagwat 👋
+# Hi, I'm Prathmesh Babasaheb Bhagwat
 
-### Aspiring Data Analyst | Power BI • Excel • SQL • Python • Tableau
+**Aspiring Data Analyst | Excel & Tableau | Data Visualization and Business Intelligence**
 
-I'm an aspiring Data Analyst learning and working with data analysis, business intelligence, and visualization tools. I enjoy exploring datasets and presenting useful insights.
+I build data-analysis projects that turn raw datasets into clear summaries, dashboards, and practical observations. My public portfolio currently includes Excel-based streaming analytics and Tableau-based Superstore sales analysis.
 
-## 🛠️ Skills & Tools
+## Featured projects
 
-- **Power BI**
-- **Microsoft Excel**
-- **SQL**
-- **Python**
-- **Tableau**
+### Spotify Streaming Analytics — Excel
 
-## 🎓 Education
+An interactive Excel dashboard exploring track popularity, artist performance, album summaries, and streaming activity.
 
-**Dr. G. Y. Pathrikar College**  
-MGM University, Chhatrapati Sambhajinagar  
-2023–2026
+- KPI cards and dashboard filters for artist and year
+- Track and artist popularity comparisons
+- Album-related summaries and streams analysis
+- Project review with data-quality checks and recommendations
 
-## 📊 Featured Project
+[View project repository](https://github.com/prathmeshbhagwat108-dev/Spotify-Streaming-Analytics) · [Read project report](https://github.com/prathmeshbhagwat108-dev/Spotify-Streaming-Analytics/blob/main/PROJECT_REPORT.md)
 
 ### Superstore Sales Analysis — Tableau
 
-Tableau project exploring Superstore sales across regions, customer segments, time periods, and product rankings.
+A Tableau project exploring sales performance across regions, customer segments, time periods, and product rankings.
 
-- Sales trends and quarterly analysis
-- Regional and customer-segment performance
-- Product rankings
-- Calculated fields and data validation
+- Regional and customer-segment analysis
+- Quarterly sales exploration
+- Product ranking and calculated-field work
+- Tableau workbook included in the repository
 
-🔗 [View my Tableau project](https://github.com/prathmeshbhagwat108-dev/superstore-sales-analysis-tableau)
+[View project repository](https://github.com/prathmeshbhagwat108-dev/superstore-sales-analysis-tableau)
 
-## 📫 Contact
+## Tools demonstrated in my projects
 
-- **Email:** [prathmeshbhagwat108@gmail.com](mailto:prathmeshbhagwat108@gmail.com)
+- **Microsoft Excel** — data summaries, pivot analysis, charts, interactive dashboarding
+- **Tableau** — visual analytics, dashboards, calculated fields
+
+## Areas of focus
+
+- Exploratory data analysis
+- Business intelligence and dashboard design
+- Data quality checks and metric validation
+- Communicating findings clearly
+
+## Connect
+
+- **GitHub:** [@prathmeshbhagwat108-dev](https://github.com/prathmeshbhagwat108-dev)
 - **LinkedIn:** [Prathmesh Bhagwat](https://www.linkedin.com/in/prathmesh-bhagwat-a95882326/)
-- **GitHub:** [prathmeshbhagwat108-dev](https://github.com/prathmeshbhagwat108-dev)
+- **Email:** [prathmeshbhagwat108@gmail.com](mailto:prathmeshbhagwat108@gmail.com)
+
+---
+
+*This profile describes the projects and tools currently represented in my public repositories. Add further skills, certifications, and experience as they are verified.*
