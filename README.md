@@ -1,71 +1,66 @@
-# Superstore Sales Analysis — Tableau
-
-**Created by Prathmesh Babasaheb Bhagwat**
+# Superstore Sales Analysis | Tableau
 
 A Tableau portfolio project exploring Superstore sales performance across regions, customer segments, time periods, and product rankings.
 
-## Overview
+## Project overview
 
-This project uses a Superstore dataset to explore business performance and present sales data in Tableau. The analysis focuses on sales trends, regional performance, customer segments, and product performance.
+This project uses a Superstore dataset to examine business performance and communicate patterns through Tableau visual analysis. The workbook includes dashboard work and supporting calculated-field / data-validation work.
 
-## Business Questions
+## Business questions
 
 - How do sales trends change over time, including quarterly patterns?
 - Which regions and customer segments contribute most to sales?
 - Which products rank highest based on the selected metric?
 - What patterns or opportunities can be identified from the dashboard?
 
-## Tools
+## Tools and artifacts
 
-- Tableau — dashboards, visual analysis, calculated fields
-- Superstore dataset — source data for sales analysis
+- **Tableau:** dashboards, visual analysis, and calculated fields
+- **Dataset:** Superstore sales data
+- **Workbook:** `Superstore Project.twb`
+
+## Analysis workflow
+
+1. Review the source dataset and available fields.
+2. Check data quality and validate calculations.
+3. Create calculated fields required for analysis.
+4. Explore regional, segment, quarterly, and product-level patterns.
+5. Build Tableau views and combine them into a dashboard.
+6. Summarize findings only after validating them against the workbook.
 
 ## Dashboard
 
-Add a screenshot of your Tableau dashboard here when ready.
+Open `Superstore Project.twb` in Tableau Desktop or a compatible Tableau environment to explore the workbook.
 
-<!-- Add dashboard image when available -->
+> A dashboard screenshot and Tableau Public link can be added here when available.
 
-**Tableau Public:** Add your published dashboard link here when available.
+## Key findings
 
-## Analysis Workflow
+Specific numeric findings are intentionally not stated in this README until they have been checked against the Tableau workbook and its underlying data.
 
-1. Review the source dataset and fields.
-2. Check data quality and validate calculations.
-3. Create calculated fields needed for analysis.
-4. Explore regional, segment, quarterly, and product-level patterns.
-5. Build Tableau views and combine them into a dashboard.
-6. Summarize verified findings and business recommendations.
+## Data quality and validation
 
-## Key Findings
+The project documentation should record checks such as missing values, duplicate records, data types, totals reconciliation, and calculated-field validation. Avoid presenting unverified metrics as final findings.
 
-Add findings after validating them against your Tableau workbook. Avoid unverified metrics.
+## Repository contents
 
-- Finding 1: …
-- Finding 2: …
-- Finding 3: …
+| File | Description |
+|---|---|
+| `Superstore Project.twb` | Tableau workbook |
+| `README.md` | Project overview and usage guide |
+| `PROFILE_README_TEMPLATE.md` | Profile introduction draft/template |
 
-## Business Recommendations
-
-Add recommendations supported by your actual analysis.
-
-- Recommendation 1: …
-- Recommendation 2: …
-
-## Data Quality & Validation
-
-Document checks performed, such as missing values, duplicates, data types, totals reconciliation, and calculated-field validation.
-
-## How to View
+## How to view
 
 1. Clone or download this repository.
-2. Open the Tableau workbook in Tableau Desktop or a compatible Tableau environment.
-3. Use the Tableau Public link above if the dashboard is published.
+2. Open `Superstore Project.twb` in Tableau Desktop.
+3. Explore the dashboard views and filters.
+4. Review calculated fields and validation notes in the workbook.
 
 ## Author
 
 **Prathmesh Babasaheb Bhagwat**
 
-- Email: [prathmeshbhagwat108@gmail.com](mailto:prathmeshbhagwat108@gmail.com)
-- LinkedIn: [Prathmesh Bhagwat](https://www.linkedin.com/in/prathmesh-bhagwat-a95882326/)
 - GitHub: [@prathmeshbhagwat108-dev](https://github.com/prathmeshbhagwat108-dev)
+- LinkedIn: [Prathmesh Bhagwat](https://www.linkedin.com/in/prathmesh-bhagwat-a95882326/)
+- Email: [prathmeshbhagwat108@gmail.com](mailto:prathmeshbhagwat108@gmail.com)
