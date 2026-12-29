@@ -32,7 +32,9 @@ This project uses a Superstore dataset to examine business performance and commu
 
 Open `Superstore Project.twb` in Tableau Desktop or a compatible Tableau environment to explore the workbook.
 
-> A dashboard screenshot and Tableau Public link can be added here when available.
+![Superstore sales dashboard in Tableau](dashboard.png)
+
+> A Tableau Public link can be added here when available.
 
 ## Key findings
 
@@ -47,6 +49,7 @@ The project documentation should record checks such as missing values, duplicate
 | File | Description |
 |---|---|
 | `Superstore Project.twb` | Tableau workbook |
+| `dashboard.png` | Dashboard screenshot |
 | `README.md` | Project overview and usage guide |
 | `PROFILE_README_TEMPLATE.md` | Profile introduction draft/template |
 
